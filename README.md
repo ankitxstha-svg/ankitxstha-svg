@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Ankit 👋
 
-<!--
-**ankitxstha-svg/ankitxstha-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior software developer based in Sydney. I'm an **IT Developer Intern (Automation – Internal Apps) at InfoTrack** and hold a **Master of Information Technology** from Swinburne University.
 
-Here are some ideas to get you started:
+I enjoy building full-stack web apps with **JavaScript, Node.js, Express, React and PostgreSQL**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+
+| Project | What it is | Tech | Links |
+|---|---|---|---|
+| **Secrets – Authentication App** | Login and registration with email/password, Google and Facebook login, sessions and hashed passwords | Node.js, Express, Passport.js, bcrypt, PostgreSQL | [Code](https://github.com/ankitxstha-svg/authentication) · Live demo: _add link_ |
+| **Book Notes** | Personal book library: search the Open Library API and save books with ratings and notes (full CRUD) | Node.js, Express, EJS, PostgreSQL, Axios | [Code](https://github.com/ankitxstha-svg/book-store) · Live demo: _add link_ |
+| **React To-Do List** | To-do app built with React hooks; tasks saved in the browser | React 18, CSS | [Code](https://github.com/ankitxstha-svg/To-do-list-app) · Live demo: _add link_ |
+
+### Skills
+JavaScript · Node.js · Express · React · PostgreSQL / SQL · HTML / CSS · Bootstrap · Git & GitHub · REST APIs
+
+### Contact
+📧 sthaxankit@gmail.com · 💼 https://www.linkedin.com/in/ankitshresthaa/
