@@ -8,12 +8,12 @@ I enjoy building full-stack web apps with **JavaScript, Node.js, Express, React 
 
 | Project | What it is | Tech | Links |
 |---|---|---|---|
-| **Secrets – Authentication App** | Login and registration with email/password, Google and Facebook login, sessions and hashed passwords | Node.js, Express, Passport.js, bcrypt, PostgreSQL | [Code](https://github.com/ankitxstha-svg/authentication) · Live demo: _add link_ |
-| **Book Notes** | Personal book library: search the Open Library API and save books with ratings and notes (full CRUD) | Node.js, Express, EJS, PostgreSQL, Axios | [Code](https://github.com/ankitxstha-svg/book-store) · Live demo: _add link_ |
-| **React To-Do List** | To-do app built with React hooks; tasks saved in the browser | React 18, CSS | [Code](https://github.com/ankitxstha-svg/To-do-list-app) · Live demo: _add link_ |
+| **Secrets – Authentication App** | Login and registration with email/password, Google and Facebook login, sessions and hashed passwords | Node.js, Express, Passport.js, bcrypt, PostgreSQL | [Code](https://github.com/ankitxstha-svg/authentication) |
+| **Book Notes** | Personal book library: search the Open Library API and save books with ratings and notes (full CRUD) | Node.js, Express, EJS, PostgreSQL, Axios | [Code](https://github.com/ankitxstha-svg/book-store) |
+| **React To-Do List** | To-do app built with React hooks; tasks saved in the browser | React 18, CSS | [Code](https://github.com/ankitxstha-svg/To-do-list-app) |
 
 ### Skills
 JavaScript · Node.js · Express · React · PostgreSQL / SQL · HTML / CSS · Bootstrap · Git & GitHub · REST APIs
 
 ### Contact
-📧 sthaxankit@gmail.com · 💼 https://www.linkedin.com/in/ankitshresthaa/
+📧 [sthaxankit@gmail.com](mailto:sthaxankit@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ankitshresthaa/)
